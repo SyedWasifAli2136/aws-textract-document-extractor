@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv
+
+# Environment — NEVER commit real credentials
+.env
+
+# Output files (generated at runtime)
+textract_output.json
+textract_output.md
+
+# Input documents — may contain sensitive data
+sample_docs/*
+!sample_docs/.gitkeep
+
+# Temp files from PDF processing
+temp_page_*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
